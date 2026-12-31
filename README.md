@@ -1,4 +1,6 @@
-# Al-Balad by Bicycle
+# Take me to Al-Balad · وصّلني البلد
+
+Ride old Jeddah by camel, bicycle or golf car.
 
 Play: https://salahmuflehi-lang.github.io/al-balad/
 
